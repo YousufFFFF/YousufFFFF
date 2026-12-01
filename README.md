@@ -13,7 +13,7 @@
 
 ---
 
-Software developer with **138 merged pull requests** in production open-source codebases — Apache Superset, Kubernetes SIGs, RISC-V International and the Mifos Initiative. I recently **completed the Mifos Summer of Code (MSOC) 2026 internship**, where I shipped the loan product creation experience for a fintech platform used by microfinance institutions in 40+ countries.
+Software developer with **141 merged pull requests** in production open-source codebases — Apache Superset, Kubernetes SIGs, RISC-V International and the Mifos Initiative. I recently **completed the Mifos Summer of Code (MSOC) 2026 internship**, where I shipped the loan product creation experience for a fintech platform used by microfinance institutions in 40+ countries.
 
 I work mainly in **TypeScript and Angular** on the frontend, with backend work in **Java / Spring Boot** and a data background from production analytics.
 
@@ -23,12 +23,12 @@ I work mainly in **TypeScript and Angular** on the frontend, with backend work i
 | Highlight | Details |
 |:--|:--|
 | **Software Intern, Mifos Initiative** | MSOC 2026, completed · delivered the UI Product Templates project for a fintech platform used in 40+ countries, including **13 loan product templates** · [PRs](#mifos-x-web-app) |
-| **138 merged pull requests** | Across five open-source organizations · [view all](https://github.com/search?q=author%3AYousufFFFF+type%3Apr+is%3Amerged&type=pullrequests) |
+| **141 merged pull requests** | Across five open-source organizations · [view all](https://github.com/search?q=author%3AYousufFFFF+type%3Apr+is%3Amerged&type=pullrequests) |
 | **Mifos X Tenant Management Plugin** | Java / Spring Boot plugin for Apache Fineract — security, tenant provisioning and lifecycle · [PRs](#mifos-x-tenant-management-plugin) |
 | **Apache Superset** · 76K ★ | Fixes in the ECharts & deck.gl rendering internals, shipped in `v6.0` · [PRs](#apache-superset) |
 | **Kubernetes SIGs** · Headlamp 8K ★ | Merged into the CNCF web UI for managing Kubernetes clusters · [PRs](#headlamp-kubernetes-sigs) |
 | **RISC-V International** | Merged into the official machine-readable ISA specification database · [PRs](#risc-v-unified-database) |
-| **Mcp Mifosx** | 50 merged PRs · [PRs](#mcp-mifosx) |
+| **Mcp Mifosx** | 52 merged PRs · [PRs](#mcp-mifosx) |
 | **Mifos X Web App React** | 1 merged PR · [PRs](#mifos-x-web-app-react) |
 | **Online Banking** | 3 merged PRs · [PRs](#online-banking) |
 | **Zowe Explorer Vscode** | 1 merged PR · [PRs](#zowe-explorer-vscode) |
@@ -185,6 +185,7 @@ The official machine-readable database of the RISC-V ISA specification, maintain
 
 | PR | What it did | Merged |
 |:--|:--|:--|
+| [#2600](https://github.com/riscv/riscv-unified-db/pull/2600) | Csr: forward menvcfgh accesses to the parent menvcfg CSR | Nov 2026 |
 | [#2578](https://github.com/riscv/riscv-unified-db/pull/2578) | Data: correct Sv32 page table level count from 3 to 2 | Sep 2026 |
 | [#2577](https://github.com/riscv/riscv-unified-db/pull/2577) | Data: make Zbc require Zbkc and define clmul/clmulh in Zbkc | Sep 2026 |
 | [#2264](https://github.com/riscv/riscv-unified-db/pull/2264) | **Floating-point CSR pseudoinstructions** — added `fscsr`, `fsrm` and `fsflags` to the `csrrw` instruction definition | Jul 2026 |
@@ -193,6 +194,8 @@ The official machine-readable database of the RISC-V ISA specification, maintain
 
 | PR | What it did | Merged |
 |:--|:--|:--|
+| [#748](https://github.com/openMF/mcp-mifosx/pull/748) | Sandbox: run the demo on Conductor, and compare the two engines | Nov 2026 |
+| [#736](https://github.com/openMF/mcp-mifosx/pull/736) | Sandbox: run identity and assessment on Conductor | Nov 2026 |
 | [#735](https://github.com/openMF/mcp-mifosx/pull/735) | Sandbox: run eligibility and registration on Conductor | Nov 2026 |
 | [#734](https://github.com/openMF/mcp-mifosx/pull/734) | Sandbox: finish an interrupted intake on a resend, on both engines | Nov 2026 |
 | [#712](https://github.com/openMF/mcp-mifosx/pull/712) | Sandbox: add Conductor OSS and run the intake workflow on it | Nov 2026 |
