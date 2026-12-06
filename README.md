@@ -13,7 +13,7 @@
 
 ---
 
-Software developer with **149 merged pull requests** in production open-source codebases — Apache Superset, Kubernetes SIGs, RISC-V International and the Mifos Initiative. I recently **completed the Mifos Summer of Code (MSOC) 2026 internship**, where I shipped the loan product creation experience for a fintech platform used by microfinance institutions in 40+ countries.
+Software developer with **151 merged pull requests** in production open-source codebases — Apache Superset, Kubernetes SIGs, RISC-V International and the Mifos Initiative. I recently **completed the Mifos Summer of Code (MSOC) 2026 internship**, where I shipped the loan product creation experience for a fintech platform used by microfinance institutions in 40+ countries.
 
 I work mainly in **TypeScript and Angular** on the frontend, with backend work in **Java / Spring Boot** and a data background from production analytics.
 
@@ -23,14 +23,14 @@ I work mainly in **TypeScript and Angular** on the frontend, with backend work i
 | Highlight | Details |
 |:--|:--|
 | **Software Intern, Mifos Initiative** | MSOC 2026, completed · delivered the UI Product Templates project for a fintech platform used in 40+ countries, including **13 loan product templates** · [PRs](#mifos-x-web-app) |
-| **149 merged pull requests** | Across five open-source organizations · [view all](https://github.com/search?q=author%3AYousufFFFF+type%3Apr+is%3Amerged&type=pullrequests) |
+| **151 merged pull requests** | Across five open-source organizations · [view all](https://github.com/search?q=author%3AYousufFFFF+type%3Apr+is%3Amerged&type=pullrequests) |
 | **Mifos X Tenant Management Plugin** | Java / Spring Boot plugin for Apache Fineract — security, tenant provisioning and lifecycle · [PRs](#mifos-x-tenant-management-plugin) |
 | **Apache Superset** · 76K ★ | Fixes in the ECharts & deck.gl rendering internals, shipped in `v6.0` · [PRs](#apache-superset) |
 | **Kubernetes SIGs** · Headlamp 8K ★ | Merged into the CNCF web UI for managing Kubernetes clusters · [PRs](#headlamp-kubernetes-sigs) |
 | **RISC-V International** | Merged into the official machine-readable ISA specification database · [PRs](#risc-v-unified-database) |
-| **Mcp Mifosx** | 56 merged PRs · [PRs](#mcp-mifosx) |
+| **Mcp Mifosx** | 57 merged PRs · [PRs](#mcp-mifosx) |
 | **Mifos X Web App React** | 3 merged PRs · [PRs](#mifos-x-web-app-react) |
-| **Online Banking** | 5 merged PRs · [PRs](#online-banking) |
+| **Online Banking** | 6 merged PRs · [PRs](#online-banking) |
 | **Zowe Explorer Vscode** | 1 merged PR · [PRs](#zowe-explorer-vscode) |
 <!-- AUTO:SUMMARY:END -->
 
@@ -194,6 +194,7 @@ The official machine-readable database of the RISC-V ISA specification, maintain
 
 | PR | What it did | Merged |
 |:--|:--|:--|
+| [#774](https://github.com/openMF/mcp-mifosx/pull/774) | Sandbox: intake records and sets aside a lead in one LOS transaction | Dec 2026 |
 | [#766](https://github.com/openMF/mcp-mifosx/pull/766) | Sandbox: registration claims the opportunity before it writes to Fineract | Dec 2026 |
 | [#763](https://github.com/openMF/mcp-mifosx/pull/763) | Sandbox: race tests for the commercial flow, on both engines | Dec 2026 |
 | [#760](https://github.com/openMF/mcp-mifosx/pull/760) | Sandbox: update Fineract to the develop build of 2026-11-30 | Dec 2026 |
@@ -263,6 +264,7 @@ The official machine-readable database of the RISC-V ISA specification, maintain
 
 | PR | What it did | Merged |
 |:--|:--|:--|
+| [#79](https://github.com/openMF/online-banking/pull/79) | Feat: view loan details, schedule and transactions (MX-471) | Dec 2026 |
 | [#76](https://github.com/openMF/online-banking/pull/76) | Feat: list my loans (MX-470) | Dec 2026 |
 | [#75](https://github.com/openMF/online-banking/pull/75) | Feat: public loan simulation (MX-472) | Dec 2026 |
 | [#74](https://github.com/openMF/online-banking/pull/74) | Feat: view savings account charges (MX-468) | Nov 2026 |
