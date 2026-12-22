@@ -13,7 +13,7 @@
 
 ---
 
-Software developer with **169 merged pull requests** in production open-source codebases — Apache Superset, Kubernetes SIGs, RISC-V International and the Mifos Initiative. I recently **completed the Mifos Summer of Code (MSOC) 2026 internship**, where I shipped the loan product creation experience for a fintech platform used by microfinance institutions in 40+ countries.
+Software developer with **174 merged pull requests** in production open-source codebases — Apache Superset, Kubernetes SIGs, RISC-V International and the Mifos Initiative. I recently **completed the Mifos Summer of Code (MSOC) 2026 internship**, where I shipped the loan product creation experience for a fintech platform used by microfinance institutions in 40+ countries.
 
 I work mainly in **TypeScript and Angular** on the frontend, with backend work in **Java / Spring Boot** and a data background from production analytics.
 
@@ -23,7 +23,7 @@ I work mainly in **TypeScript and Angular** on the frontend, with backend work i
 | Highlight | Details |
 |:--|:--|
 | **Software Intern, Mifos Initiative** | MSOC 2026, completed · delivered the UI Product Templates project for a fintech platform used in 40+ countries, including **13 loan product templates** · [PRs](#mifos-x-web-app) |
-| **169 merged pull requests** | Across five open-source organizations · [view all](https://github.com/search?q=author%3AYousufFFFF+type%3Apr+is%3Amerged&type=pullrequests) |
+| **174 merged pull requests** | Across five open-source organizations · [view all](https://github.com/search?q=author%3AYousufFFFF+type%3Apr+is%3Amerged&type=pullrequests) |
 | **Mifos X Tenant Management Plugin** | Java / Spring Boot plugin for Apache Fineract — security, tenant provisioning and lifecycle · [PRs](#mifos-x-tenant-management-plugin) |
 | **Apache Superset** · 76K ★ | Fixes in the ECharts & deck.gl rendering internals, shipped in `v6.0` · [PRs](#apache-superset) |
 | **Kubernetes SIGs** · Headlamp 8K ★ | Merged into the CNCF web UI for managing Kubernetes clusters · [PRs](#headlamp-kubernetes-sigs) |
@@ -44,7 +44,7 @@ I work mainly in **TypeScript and Angular** on the frontend, with backend work i
 - Designed hidden-defaults payload logic so products submit valid API payloads without exposing every field to the user
 - Delivered a library of **13 loan product templates** — BNPL, gold, auto, JLG, home, mortgage, consumer durable and more
 - Added white-label tenant theming end to end: web UI plus the Fineract backend endpoints behind it
-- **67 merged PRs** across the Mifos web app and Fineract plugins; still contributing after the internship (tenant management UI and plugin)
+- **72 merged PRs** across the Mifos web app and Fineract plugins; still contributing after the internship (tenant management UI and plugin)
 
 **Open-Source Contributor — Apache Superset**<br/>
 <sub>Nov 2025 – present · TypeScript, React, ECharts, deck.gl</sub>
@@ -73,20 +73,25 @@ I work mainly in **TypeScript and Angular** on the frontend, with backend work i
 
 | PR | What it did | Merged |
 |:--|:--|:--|
+| [selfservice-plugin #373](https://github.com/openMF/selfservice-plugin/pull/373) | **MX-804** — Require the transaction PIN to send a remittance | Dec 2026 |
+| [selfservice-plugin #372](https://github.com/openMF/selfservice-plugin/pull/372) | **MX-803** — Require the transaction PIN to add, change or remove a beneficiary | Dec 2026 |
+| [selfservice-plugin #371](https://github.com/openMF/selfservice-plugin/pull/371) | **MX-805** — Add challenge status endpoint and display details to transaction authorization challenges | Dec 2026 |
+| [selfservice-plugin #370](https://github.com/openMF/selfservice-plugin/pull/370) | **MX-802** — Rework the transaction PIN as a separate authorization framework | Dec 2026 |
+| [selfservice-plugin #369](https://github.com/openMF/selfservice-plugin/pull/369) | **MX-802** — Transaction PIN and step-up authorization | Dec 2026 |
 | [#4539](https://github.com/openMF/web-app/pull/4539) | **WEB-1682** — Show the receivable and goodwill credit accounts on the working capital product view, and keep the product type in the list URL | Dec 2026 |
 | [selfservice-plugin #314](https://github.com/openMF/selfservice-plugin/pull/314) | **MX-746** — Add self-service API to upload and list KYC documents | Dec 2026 |
+
+<details>
+<summary>Show 65 more Mifos PRs</summary>
+<br/>
+
+| PR | What it did | Merged |
+|:--|:--|:--|
 | [selfservice-plugin #298](https://github.com/openMF/selfservice-plugin/pull/298) | **MX-712** — Add nearest-branch locator endpoint | Dec 2026 |
 | [#4295](https://github.com/openMF/web-app/pull/4295) | **WEB-1446** — Redesign backend info footer as a status bar with a System information panel | Nov 2026 |
 | [#4163](https://github.com/openMF/web-app/pull/4163) | **WEB-1307** — Enable the Data Table edit button for stored old dates, zeros and No values | Oct 2026 |
 | [#4093](https://github.com/openMF/web-app/pull/4093) | **WEB-1297** — Show distinct login failed and session expired messages | Oct 2026 |
 | [#4047](https://github.com/openMF/web-app/pull/4047) | **WEB-1269** — Fix remaining translation defects missed by WEB-1266 | Sep 2026 |
-
-<details>
-<summary>Show 60 more Mifos PRs</summary>
-<br/>
-
-| PR | What it did | Merged |
-|:--|:--|:--|
 | [#4041](https://github.com/openMF/web-app/pull/4041) | **WEB-1266** — Fix translation defects across all 13 locale catalogues | Sep 2026 |
 | [#4036](https://github.com/openMF/web-app/pull/4036) | **WEB-1252** — Add tenant creation, editing and lifecycle actions | Sep 2026 |
 | [#4035](https://github.com/openMF/web-app/pull/4035) | **WEB-1242** — Add the tenant management administration UI | Sep 2026 |
