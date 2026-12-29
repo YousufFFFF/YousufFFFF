@@ -13,7 +13,7 @@
 
 ---
 
-Software developer with **200 merged pull requests** in production open-source codebases — Apache Superset, Kubernetes SIGs, RISC-V International and the Mifos Initiative. I recently **completed the Mifos Summer of Code (MSOC) 2026 internship**, where I shipped the loan product creation experience for a fintech platform used by microfinance institutions in 40+ countries.
+Software developer with **201 merged pull requests** in production open-source codebases — Apache Superset, Kubernetes SIGs, RISC-V International and the Mifos Initiative. I recently **completed the Mifos Summer of Code (MSOC) 2026 internship**, where I shipped the loan product creation experience for a fintech platform used by microfinance institutions in 40+ countries.
 
 I work mainly in **TypeScript and Angular** on the frontend, with backend work in **Java / Spring Boot** and a data background from production analytics.
 
@@ -23,7 +23,7 @@ I work mainly in **TypeScript and Angular** on the frontend, with backend work i
 | Highlight | Details |
 |:--|:--|
 | **Software Intern, Mifos Initiative** | MSOC 2026, completed · delivered the UI Product Templates project for a fintech platform used in 40+ countries, including **13 loan product templates** · [PRs](#mifos-x-web-app) |
-| **200 merged pull requests** | Across five open-source organizations · [view all](https://github.com/search?q=author%3AYousufFFFF+type%3Apr+is%3Amerged&type=pullrequests) |
+| **201 merged pull requests** | Across five open-source organizations · [view all](https://github.com/search?q=author%3AYousufFFFF+type%3Apr+is%3Amerged&type=pullrequests) |
 | **Mifos X Tenant Management Plugin** | Java / Spring Boot plugin for Apache Fineract — security, tenant provisioning and lifecycle · [PRs](#mifos-x-tenant-management-plugin) |
 | **Apache Superset** · 76K ★ | Fixes in the ECharts & deck.gl rendering internals, shipped in `v6.0` · [PRs](#apache-superset) |
 | **Kubernetes SIGs** · Headlamp 8K ★ | Merged into the CNCF web UI for managing Kubernetes clusters · [PRs](#headlamp-kubernetes-sigs) |
@@ -31,7 +31,7 @@ I work mainly in **TypeScript and Angular** on the frontend, with backend work i
 | **Fineract** | 3 merged PRs · [PRs](#fineract) |
 | **Mcp Mifosx** | 60 merged PRs · [PRs](#mcp-mifosx) |
 | **Mifos X Web App React** | 15 merged PRs · [PRs](#mifos-x-web-app-react) |
-| **Mobile Banking** | 1 merged PR · [PRs](#mobile-banking) |
+| **Mobile Banking** | 2 merged PRs · [PRs](#mobile-banking) |
 | **Online Banking** | 7 merged PRs · [PRs](#online-banking) |
 | **Savings Plugin** | 2 merged PRs · [PRs](#savings-plugin) |
 | **Zowe Explorer Vscode** | 1 merged PR · [PRs](#zowe-explorer-vscode) |
@@ -317,6 +317,7 @@ The official machine-readable database of the RISC-V ISA specification, maintain
 
 | PR | What it did | Merged |
 |:--|:--|:--|
+| [#21](https://github.com/openMF/mobile-banking/pull/21) | **MX-858** — Docs: show where the gateway URL and the tenant are set | Dec 2026 |
 | [#20](https://github.com/openMF/mobile-banking/pull/20) | **MX-858** — Feat: replace the app with the new Ionic 9, Angular 22 and Capacitor 8 version | Dec 2026 |
 
 ### Online Banking
