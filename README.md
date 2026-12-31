@@ -13,7 +13,7 @@
 
 ---
 
-Software developer with **224 merged pull requests** in production open-source codebases — Apache Superset, Kubernetes SIGs, RISC-V International and the Mifos Initiative. I recently **completed the Mifos Summer of Code (MSOC) 2026 internship**, where I shipped the loan product creation experience for a fintech platform used by microfinance institutions in 40+ countries.
+Software developer with **228 merged pull requests** in production open-source codebases — Apache Superset, Kubernetes SIGs, RISC-V International and the Mifos Initiative. I recently **completed the Mifos Summer of Code (MSOC) 2026 internship**, where I shipped the loan product creation experience for a fintech platform used by microfinance institutions in 40+ countries.
 
 I work mainly in **TypeScript and Angular** on the frontend, with backend work in **Java / Spring Boot** and a data background from production analytics.
 
@@ -23,13 +23,13 @@ I work mainly in **TypeScript and Angular** on the frontend, with backend work i
 | Highlight | Details |
 |:--|:--|
 | **Software Intern, Mifos Initiative** | MSOC 2026, completed · delivered the UI Product Templates project for a fintech platform used in 40+ countries, including **13 loan product templates** · [PRs](#mifos-x-web-app) |
-| **224 merged pull requests** | Across six open-source organizations · [view all](https://github.com/search?q=author%3AYousufFFFF+type%3Apr+is%3Amerged&type=pullrequests) |
+| **228 merged pull requests** | Across six open-source organizations · [view all](https://github.com/search?q=author%3AYousufFFFF+type%3Apr+is%3Amerged&type=pullrequests) |
 | **Mifos X Tenant Management Plugin** | Java / Spring Boot plugin for Apache Fineract — security, tenant provisioning and lifecycle · [PRs](#mifos-x-tenant-management-plugin) |
 | **Apache Superset** · 76K ★ | Fixes in the ECharts & deck.gl rendering internals, shipped in `v6.0` · [PRs](#apache-superset) |
 | **Kubernetes SIGs** · Headlamp 8K ★ | Merged into the CNCF web UI for managing Kubernetes clusters · [PRs](#headlamp-kubernetes-sigs) |
 | **RISC-V International** | Merged into the official machine-readable ISA specification database · [PRs](#risc-v-unified-database) |
 | **Fineract** | 3 merged PRs · [PRs](#fineract) |
-| **Anodos** | 16 merged PRs · [PRs](#anodos) |
+| **Anodos** | 19 merged PRs · [PRs](#anodos) |
 | **Mcp Mifosx** | 60 merged PRs · [PRs](#mcp-mifosx) |
 | **Mifos X Web App React** | 15 merged PRs · [PRs](#mifos-x-web-app-react) |
 | **Mobile Banking** | 6 merged PRs · [PRs](#mobile-banking) |
@@ -47,7 +47,7 @@ I work mainly in **TypeScript and Angular** on the frontend, with backend work i
 - Designed hidden-defaults payload logic so products submit valid API payloads without exposing every field to the user
 - Delivered a library of **13 loan product templates** — BNPL, gold, auto, JLG, home, mortgage, consumer durable and more
 - Added white-label tenant theming end to end: web UI plus the Fineract backend endpoints behind it
-- **93 merged PRs** across the Mifos web app and Fineract plugins; still contributing after the internship (tenant management UI and plugin)
+- **94 merged PRs** across the Mifos web app and Fineract plugins; still contributing after the internship (tenant management UI and plugin)
 
 **Open-Source Contributor — Apache Superset**<br/>
 <sub>Nov 2025 – present · TypeScript, React, ECharts, deck.gl</sub>
@@ -76,20 +76,21 @@ I work mainly in **TypeScript and Angular** on the frontend, with backend work i
 
 | PR | What it did | Merged |
 |:--|:--|:--|
+| [#5000](https://github.com/openMF/web-app/pull/5000) | **WEB-1740** — Redesign the head cashier supply with vault piece counts and register status | Dec 2026 |
 | [#4609](https://github.com/openMF/web-app/pull/4609) | **WEB-1739** — Redesign the vault opening with a second custodian signing from their own session | Dec 2026 |
 | [#4908](https://github.com/openMF/web-app/pull/4908) | **WEB-2058** — Translate the calculation type of a breach | Dec 2026 |
 | [selfservice-plugin #443](https://github.com/openMF/selfservice-plugin/pull/443) | **MX-896** — Require a video for changes to the plugin | Dec 2026 |
 | [#4848](https://github.com/openMF/web-app/pull/4848) | **WEB-1869** — Fix the breach and near breach lists and limit their names | Dec 2026 |
 | [selfservice-plugin #433](https://github.com/openMF/selfservice-plugin/pull/433) | **MX-844** — Fix the review comments of the shareholder verification | Dec 2026 |
 | [#4789](https://github.com/openMF/web-app/pull/4789) | **WEB-1926** — Play video documents (MP4, WebM, MOV) in the document previews | Dec 2026 |
-| [selfservice-plugin #432](https://github.com/openMF/selfservice-plugin/pull/432) | **MX-844** — Verify the shareholders with 25 % or more of a company | Dec 2026 |
 
 <details>
-<summary>Show 86 more Mifos PRs</summary>
+<summary>Show 87 more Mifos PRs</summary>
 <br/>
 
 | PR | What it did | Merged |
 |:--|:--|:--|
+| [selfservice-plugin #432](https://github.com/openMF/selfservice-plugin/pull/432) | **MX-844** — Verify the shareholders with 25 % or more of a company | Dec 2026 |
 | [selfservice-plugin #428](https://github.com/openMF/selfservice-plugin/pull/428) | **MX-842** — Find an existing client by any ID on file | Dec 2026 |
 | [selfservice-plugin #423](https://github.com/openMF/selfservice-plugin/pull/423) | **MX-838** — Refuse a recovery code by SMS when no channel is available | Dec 2026 |
 | [selfservice-plugin #416](https://github.com/openMF/selfservice-plugin/pull/416) | **MX-828** — Accept the username when renewing a password | Dec 2026 |
@@ -236,6 +237,9 @@ The official machine-readable database of the RISC-V ISA specification, maintain
 
 | PR | What it did | Merged |
 |:--|:--|:--|
+| [#19](https://github.com/muzz1297/Anodos/pull/19) | Update Expo and React Native | Dec 2026 |
+| [#18](https://github.com/muzz1297/Anodos/pull/18) | Add a guide for the Play Store | Dec 2026 |
+| [#17](https://github.com/muzz1297/Anodos/pull/17) | Show the ANODOS logo as app icon and start screen | Dec 2026 |
 | [#16](https://github.com/muzz1297/Anodos/pull/16) | Count push-ups and pull-ups with the camera | Dec 2026 |
 | [#15](https://github.com/muzz1297/Anodos/pull/15) | Prepare the backend to go online | Dec 2026 |
 | [#14](https://github.com/muzz1297/Anodos/pull/14) | Test and build the app automatically on GitHub | Dec 2026 |
