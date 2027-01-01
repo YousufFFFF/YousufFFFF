@@ -13,7 +13,7 @@
 
 ---
 
-Software developer with **228 merged pull requests** in production open-source codebases — Apache Superset, Kubernetes SIGs, RISC-V International and the Mifos Initiative. I recently **completed the Mifos Summer of Code (MSOC) 2026 internship**, where I shipped the loan product creation experience for a fintech platform used by microfinance institutions in 40+ countries.
+Software developer with **229 merged pull requests** in production open-source codebases — Apache Superset, Kubernetes SIGs, RISC-V International and the Mifos Initiative. I recently **completed the Mifos Summer of Code (MSOC) 2026 internship**, where I shipped the loan product creation experience for a fintech platform used by microfinance institutions in 40+ countries.
 
 I work mainly in **TypeScript and Angular** on the frontend, with backend work in **Java / Spring Boot** and a data background from production analytics.
 
@@ -23,7 +23,7 @@ I work mainly in **TypeScript and Angular** on the frontend, with backend work i
 | Highlight | Details |
 |:--|:--|
 | **Software Intern, Mifos Initiative** | MSOC 2026, completed · delivered the UI Product Templates project for a fintech platform used in 40+ countries, including **13 loan product templates** · [PRs](#mifos-x-web-app) |
-| **228 merged pull requests** | Across six open-source organizations · [view all](https://github.com/search?q=author%3AYousufFFFF+type%3Apr+is%3Amerged&type=pullrequests) |
+| **229 merged pull requests** | Across six open-source organizations · [view all](https://github.com/search?q=author%3AYousufFFFF+type%3Apr+is%3Amerged&type=pullrequests) |
 | **Mifos X Tenant Management Plugin** | Java / Spring Boot plugin for Apache Fineract — security, tenant provisioning and lifecycle · [PRs](#mifos-x-tenant-management-plugin) |
 | **Apache Superset** · 76K ★ | Fixes in the ECharts & deck.gl rendering internals, shipped in `v6.0` · [PRs](#apache-superset) |
 | **Kubernetes SIGs** · Headlamp 8K ★ | Merged into the CNCF web UI for managing Kubernetes clusters · [PRs](#headlamp-kubernetes-sigs) |
@@ -32,7 +32,7 @@ I work mainly in **TypeScript and Angular** on the frontend, with backend work i
 | **Anodos** | 19 merged PRs · [PRs](#anodos) |
 | **Mcp Mifosx** | 60 merged PRs · [PRs](#mcp-mifosx) |
 | **Mifos X Web App React** | 15 merged PRs · [PRs](#mifos-x-web-app-react) |
-| **Mobile Banking** | 6 merged PRs · [PRs](#mobile-banking) |
+| **Mobile Banking** | 7 merged PRs · [PRs](#mobile-banking) |
 | **Online Banking** | 7 merged PRs · [PRs](#online-banking) |
 | **Savings Plugin** | 2 merged PRs · [PRs](#savings-plugin) |
 | **Zowe Explorer Vscode** | 1 merged PR · [PRs](#zowe-explorer-vscode) |
@@ -346,6 +346,7 @@ The official machine-readable database of the RISC-V ISA specification, maintain
 
 | PR | What it did | Merged |
 |:--|:--|:--|
+| [#26](https://github.com/openMF/mobile-banking/pull/26) | **MX-897** — Feat(ios): add the iPhone project and build it on GitHub | Dec 2026 |
 | [#25](https://github.com/openMF/mobile-banking/pull/25) | **MX-896** — Docs: require a video for changes to the app | Dec 2026 |
 | [#24](https://github.com/openMF/mobile-banking/pull/24) | **MX-894** — Docs: add the demo users to the README and the release page | Dec 2026 |
 | [#23](https://github.com/openMF/mobile-banking/pull/23) | **MX-894** — Feat: publish a demo APK on GitHub Releases | Dec 2026 |
